@@ -1,0 +1,23 @@
+.env
+__pycache__/
+*.pyc
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.venv/
+
+# Local database and logs
+data/*.db
+outputs/*.log
+
+# Windows shortcuts
+*.lnk
+
+# Local user data
+data/conversation_history.json
+data/tasks.json
+data/*.db
